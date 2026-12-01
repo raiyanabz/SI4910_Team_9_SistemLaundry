@@ -8,8 +8,20 @@
 </head>
 <body class="bg-gray-100 text-gray-800">
     <nav class="bg-white shadow">
-        <div class="container mx-auto px-6 py-4">
+        <div class="container mx-auto px-6 py-4 flex items-center justify-between">
             <a href="{{ route('customer.index') }}" class="text-xl font-bold text-blue-700">Manajemen Customer</a>
+
+            @auth
+                <div class="flex items-center gap-4">
+                    <span class="text-sm text-gray-600">{{ auth()->user()->name ?? auth()->user()->email }}</span>
+                    <form method="POST" action="{{ route('logout') }}">
+                        @csrf
+                        <button type="submit" class="bg-red-600 hover:bg-red-700 text-white text-sm font-semibold px-4 py-1.5 rounded-lg transition">
+                            Logout
+                        </button>
+                    </form>
+                </div>
+            @endauth
         </div>
     </nav>
 
