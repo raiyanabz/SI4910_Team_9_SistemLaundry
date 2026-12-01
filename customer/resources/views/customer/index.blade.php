@@ -25,6 +25,7 @@
             <tbody>
                 @forelse ($customers as $item)
                     <tr>
+                        <!-- ghmghfcghghvhbghvfg -->
                         <td class="border p-3">{{ $item->nama_customer }}</td>
                         <td class="border p-3">{{ $item->no_hp }}</td>
                         <td class="border p-3">{{ $item->alamat }}</td>
