@@ -13,8 +13,18 @@ class DatabaseSeeder extends Seeder
         User::updateOrCreate(
             ['email' => 'admin@laundry.test'],
             [
-                'nama' => 'Admin Customer',
+                'name' => 'Admin Customer',
                 'password' => Hash::make('password123'),
+                'role' => 'admin',
+            ]
+        );
+
+        User::updateOrCreate(
+            ['email' => 'user@laundry.test'],
+            [
+                'name' => 'Pelanggan',
+                'password' => Hash::make('password123'),
+                'role' => 'user',
             ]
         );
     }
