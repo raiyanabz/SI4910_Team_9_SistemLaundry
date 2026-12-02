@@ -8,6 +8,6 @@
         <p class="mb-2"><strong>Kode Mesin:</strong> {{ $mesin->kode_mesin }}</p>
         <p class="mb-2"><strong>Merek:</strong> {{ $mesin->merek }}</p>
         <p class="mb-4"><strong>Model:</strong> {{ $mesin->model }}</p>
-        <a href="{{ route('mesins.index') }}" class="inline-block bg-gray-300 py-2 px-6 rounded-full hover:bg-gray-400">Kembali</a>
+        <a href="{{ route('mesin.index') }}" class="inline-block bg-gray-300 py-2 px-6 rounded-full hover:bg-gray-400">Kembali</a>
     </div>
 @endsection

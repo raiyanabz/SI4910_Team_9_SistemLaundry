@@ -15,7 +15,7 @@
         <p style="color: red;">{{ $errors->first() }}</p>
     @endif
 
-    <form method="POST" action="{{ url('/login') }}">
+    <form method="POST" action="{{ route('login.store') }}">
         @csrf
         <div>
             <label for="email">Email</label>

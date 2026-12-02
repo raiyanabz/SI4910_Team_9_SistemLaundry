@@ -6,7 +6,7 @@
     <div class="max-w-2xl mx-auto">
         <h1 class="text-3xl font-semibold mb-6">Tambah Mesin</h1>
 
-        <form action="{{ route('mesins.store') }}" method="POST" class="bg-white p-6 rounded-lg shadow">
+        <form action="{{ route('mesin.store') }}" method="POST" class="bg-white p-6 rounded-lg shadow">
             @csrf
 
             <div class="mb-4">
@@ -34,7 +34,7 @@
             </div>
 
             <div class="flex gap-3">
-                <a href="{{ route('mesins.index') }}" class="bg-gray-300 py-2 px-6 rounded-full hover:bg-gray-400">Kembali</a>
+                <a href="{{ route('mesin.index') }}" class="bg-gray-300 py-2 px-6 rounded-full hover:bg-gray-400">Kembali</a>
                 <button type="submit" class="bg-green-600 text-white py-2 px-6 rounded-full hover:bg-green-700">Simpan</button>
             </div>
         </form>
