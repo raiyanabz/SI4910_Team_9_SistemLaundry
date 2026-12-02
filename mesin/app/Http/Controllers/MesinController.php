@@ -28,7 +28,7 @@ class MesinController extends Controller
 
         Mesin::create($request->only(['kode_mesin', 'merek', 'model']));
 
-        return redirect()->route('mesins.index')
+        return redirect()->route('mesin.index')
             ->with('success', 'Data mesin berhasil ditambahkan!');
     }
 
@@ -52,7 +52,7 @@ class MesinController extends Controller
 
         $mesin->update($request->only(['kode_mesin', 'merek', 'model']));
 
-        return redirect()->route('mesins.index')
+        return redirect()->route('mesin.index')
             ->with('success', 'Data mesin berhasil diperbarui!');
     }
 
@@ -60,7 +60,7 @@ class MesinController extends Controller
     {
         $mesin->delete();
 
-        return redirect()->route('mesins.index')
+        return redirect()->route('mesin.index')
             ->with('success', 'Data mesin berhasil dihapus!');
     }
 }
